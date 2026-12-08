@@ -13,7 +13,7 @@
 
 ## 📒 Registro Voti
 
-I started with a website to track my grades and see how my next test score could change my average. That grew into an Android app that can import grades from a screenshot. Now I’m building a Windows version.
+I started with a website to track my grades and see how my next test score could change my average. That grew into an Android app and Windows app that can import grades from a screenshot.
 
 | Platform | Project | Tech stack |
 | :-- | :-- | :-- |
