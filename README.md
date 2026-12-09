@@ -17,8 +17,8 @@ I started with a website to track my grades and see how my next test score could
 
 | Platform | Project | Tech stack |
 | :-- | :-- | :-- |
-| 🌐 **Web** | [Registro Voti](https://github.com/silviu-x/registro-voti) · Grade tracking, subject averages, and what-if calculations | `JavaScript` · `HTML` · `CSS` |
-| 📱 **Android** | [Registro Voti Android](https://github.com/silviu-x/registro-voti-android) · Native app that imports grades from screenshots | `Kotlin` |
+| 🌐 **Web** | [Registro Voti](https://github.com/silviu-x/registro-voti) · Grade tracking, subject averages, and what-if calculations | `JavaScript` · `HTML` · `CSS` · `Python`|
+| 📱 **Android** | [Registro Voti Android](https://github.com/silviu-x/registro-voti-android) · Native app that imports grades from screenshots | `Kotlin` · `Java`|
 | 🖥️ **Windows** | [Registro Voti Windows](https://github.com/silviu-x/registro-voti-windows) · Native desktop app in development | `C#` · `WinUI 3` · `Rust` |
 
 ## 🔧 What I work with
